@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard Security - Enterprise Cybersecurity Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="network-bg"></div>
+
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>CyberGuard</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="active" data-i18n="nav.home">Home</a></li>
+                <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#services" data-i18n="nav.services">Services</a></li>
+                <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">EN</button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <div class="lang-option" data-lang="en">English</div>
+                        <div class="lang-option" data-lang="ar">العربية</div>
+                        <div class="lang-option" data-lang="pt">Português</div>
+                        <div class="lang-option" data-lang="it">Italiano</div>
+                        <div class="lang-option" data-lang="es">Español</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-i18n="hero.title">Enterprise Cybersecurity Solutions</h1>
+                <p data-i18n="hero.subtitle">Protect your business from sophisticated cyber threats with our comprehensive security services and 24/7 monitoring.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn primary" data-i18n="hero.consultBtn">Get Started</a>
+                    <a href="#services" class="btn secondary" data-i18n="hero.servicesBtn">Explore Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="500">0+</span>
+                        <span class="stat-label" data-i18n="stats.clients">Clients Protected</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="99.9">0%</span>
+                        <span class="stat-label" data-i18n="stats.protection">Threat Prevention</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="24">24/7</span>
+                        <span class="stat-label" data-i18n="stats.monitoring">Security Monitoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="about.title">About Us</h2>
+                <p data-i18n="about.subtitle">Leading provider of enterprise cybersecurity solutions since 2015</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-i18n="about.motto">We protect what matters most</h3>
+                    <p data-i18n="about.description">CyberGuard Security delivers comprehensive cybersecurity solutions to enterprises worldwide. Our team of experts combines cutting-edge technology with proven methodologies to ensure your digital assets remain secure.</p>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4 data-i18n="about.features.advanced">Advanced Protection</h4>
+                            <p data-i18n="about.features.advancedDesc">Multi-layered security approach</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <h4 data-i18n="about.features.monitoring">24/7 Monitoring</h4>
+                            <p data-i18n="about.features.monitoringDesc">Round-the-clock threat detection</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-certificate"></i>
+                            <h4 data-i18n="about.features.certified">Certified Experts</h4>
+                            <p data-i18n="about.features.certifiedDesc">Industry-certified professionals</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-chart-line"></i>
+                            <h4 data-i18n="about.features.proactive">Proactive Defense</h4>
+                            <p data-i18n="about.features.proactiveDesc">Prevent threats before they happen</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="certificate">
+                        <i class="fas fa-certificate"></i>
+                        <div>
+                            <h4>ISO 27001</h4>
+                            <p data-i18n="about.certificates.iso">Information security management</p>
+                        </div>
+                    </div>
+                    <div class="certificate">
+                        <i class="fas fa-trophy"></i>
+                        <div>
+                            <h4 data-i18n="about.certificates.award">Best Security Provider 2024</h4>
+                            <p data-i18n="about.certificates.international">International Cybersecurity Awards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="services.title">Our Services</h2>
+                <p data-i18n="services.subtitle">Comprehensive security solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3 data-i18n="services.pentest.title">Penetration Testing</h3>
+                    <p data-i18n="services.pentest.desc">Identify vulnerabilities before attackers do with comprehensive security assessments.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.pentest.features.network">Network penetration testing</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.pentest.features.web">Web application testing</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.pentest.features.social">Social engineering simulations</span></li>
+                    </ul>
+                    <a href="#" class="service-link" data-i18n="services.readMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 data-i18n="services.network.title">Network Security</h3>
+                    <p data-i18n="services.network.desc">Protect your infrastructure with next-generation firewalls and intrusion prevention.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.network.features.firewall">Firewall configuration</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.network.features.ips">IDS/IPS implementation</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.network.features.segmentation">Network segmentation</span></li>
+                    </ul>
+                    <a href="#" class="service-link" data-i18n="services.readMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 data-i18n="services.cloud.title">Cloud Security</h3>
+                    <p data-i18n="services.cloud.desc">Secure your cloud infrastructure across AWS, Azure, and Google Cloud Platform.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.cloud.features.cspm">Cloud security posture management</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.cloud.features.container">Container security</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.cloud.features.devsecops">DevSecOps integration</span></li>
+                    </ul>
+                    <a href="#" class="service-link" data-i18n="services.readMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3 data-i18n="services.incident.title">Incident Response</h3>
+                    <p data-i18n="services.incident.desc">Rapid response and recovery when security breaches occur.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.incident.features.hotline">24/7 incident hotline</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.incident.features.forensics">Digital forensics</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="services.incident.features.recovery">Recovery and remediation</span></li>
+                    </ul>
+                    <a href="#" class="service-link" data-i18n="services.readMore">Learn more <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="portfolio.title">Success Stories</h2>
+                <p data-i18n="portfolio.subtitle">Trusted by leading organizations worldwide</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all" data-i18n="portfolio.filters.all">All Projects</button>
+                <button class="filter-btn" data-filter="financial" data-i18n="portfolio.filters.financial">Financial</button>
+                <button class="filter-btn" data-filter="healthcare" data-i18n="portfolio.filters.healthcare">Healthcare</button>
+                <button class="filter-btn" data-filter="tech" data-i18n="portfolio.filters.tech">Technology</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="financial">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Financial Security">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.items.bank.title">Global Investment Bank</h3>
+                        <p data-i18n="portfolio.items.bank.category">Complete security infrastructure overhaul</p>
+                        <span class="portfolio-year">2024</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="healthcare">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Healthcare Security">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.items.healthcare.title">Regional Healthcare Network</h3>
+                        <p data-i18n="portfolio.items.healthcare.category">HIPAA compliance implementation</p>
+                        <span class="portfolio-year">2023</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="tech">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tech Security">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.items.saas.title">SaaS Platform</h3>
+                        <p data-i18n="portfolio.items.saas.category">Cloud security architecture design</p>
+                        <span class="portfolio-year">2024</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="financial">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Fintech Security">
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="portfolio.items.fintech.title">Fintech Startup</h3>
+                        <p data-i18n="portfolio.items.fintech.category">PCI DSS compliance and security audit</p>
+                        <span class="portfolio-year">2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="team.title">Leadership Team</h2>
+                <p data-i18n="team.subtitle">Industry experts with decades of combined experience</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="CEO">
+                    </div>
+                    <h3>Michael Chen</h3>
+                    <p data-i18n="team.members.ceo">Chief Executive Officer</p>
+                    <span class="experience" data-i18n="team.members.ceoExp">20+ years in cybersecurity</span>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="CTO">
+                    </div>
+                    <h3>Sarah Williams</h3>
+                    <p data-i18n="team.members.cto">Chief Technology Officer</p>
+                    <span class="experience" data-i18n="team.members.ctoExp">15+ years in security architecture</span>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="CISO">
+                    </div>
+                    <h3>David Rodriguez</h3>
+                    <p data-i18n="team.members.ciso">Chief Information Security Officer</p>
+                    <span class="experience" data-i18n="team.members.cisoExp">18+ years in information security</span>
+                    <div class="member-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="contact.title">Contact Us</h2>
+                <p data-i18n="contact.subtitle">Get in touch with our security experts</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.info.title">Let's talk about your security needs</h3>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-i18n="contact.info.phone">Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-i18n="contact.info.email">Email</h4>
+                            <p>contact@cyberguard.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-i18n="contact.info.office">Office</h4>
+                            <p data-i18n="contact.info.address">123 Security Ave, Suite 100<br>San Francisco, CA 94105</p>
+                        </div>
+                    </div>
+                    <div class="security-badge">
+                        <i class="fas fa-lock"></i>
+                        <span data-i18n="contact.security">Your information is encrypted and secure</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Full Name" data-i18n-placeholder="contact.form.name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email Address" data-i18n-placeholder="contact.form.email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Phone Number" data-i18n-placeholder="contact.form.phone">
+                    </div>
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="" disabled selected data-i18n="contact.form.selectService">Select a service</option>
+                            <option value="pentest" data-i18n="contact.form.services.pentest">Penetration Testing</option>
+                            <option value="network" data-i18n="contact.form.services.network">Network Security</option>
+                            <option value="cloud" data-i18n="contact.form.services.cloud">Cloud Security</option>
+                            <option value="incident" data-i18n="contact.form.services.incident">Incident Response</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="How can we help you?" data-i18n-placeholder="contact.form.message" rows="4" required></textarea>
+                    </div>
+                    <div class="form-group captcha">
+                        <div class="captcha-box">
+                            <span id="captchaQuestion">5 + 3 = ?</span>
+                            <input type="text" name="captcha" placeholder="Answer" data-i18n-placeholder="contact.form.captcha" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn primary submit-btn" data-i18n="contact.form.submit">Send Message</button>
+                    <div class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>CyberGuard</span>
+                    </div>
+                    <p data-i18n="footer.tagline">Enterprise-grade cybersecurity solutions for modern businesses.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.company">Company</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="#team" data-i18n="footer.leadership">Leadership</a></li>
+                        <li><a href="#" data-i18n="footer.careers">Careers</a></li>
+                        <li><a href="#" data-i18n="footer.news">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.services">Services</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="services.pentest.title">Penetration Testing</a></li>
+                        <li><a href="#" data-i18n="services.network.title">Network Security</a></li>
+                        <li><a href="#" data-i18n="services.cloud.title">Cloud Security</a></li>
+                        <li><a href="#" data-i18n="services.incident.title">Incident Response</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.subscribe">Subscribe</h4>
+                    <p data-i18n="footer.subscribeText">Get the latest security updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email address" data-i18n-placeholder="footer.emailPlaceholder">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>
+                    &copy; 2026 CyberGuard Security. <span data-i18n="footer.rights">All rights reserved.</span>
+                </div>
+                <div>
+                    <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+                    <a href="#" data-i18n="footer.terms">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollTop" class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
